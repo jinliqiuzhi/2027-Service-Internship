@@ -1,7 +1,539 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1215871,
+      "title": "餐饮厨房实习生（西厨房/饼房）",
+      "company": "Shenzhen Marriott Hotel Golden Bay",
+      "brand": "Shenzhen Marriott Hotel Golden Bay",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/ba57a4be-10fb-4360-8c30-e508a971f659",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "餐饮学徒",
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2800,
+      "salary_max": 3000,
+      "skills": [],
+      "posted_at": "2026-12-18T09:48:22",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:11:10.436167"
+    },
+    {
+      "id": 1215873,
+      "title": "中餐厅实习生 Chinese Restaurant Trainee",
+      "company": "万豪",
+      "brand": "万豪",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/afc39597-5bf9-4e8e-b07b-c0a22ebbe8dc",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2800,
+      "salary_max": 3000,
+      "skills": [
+        "菜单及饮料单上的内容",
+        "岗位工作相关产品知识"
+      ],
+      "posted_at": "2026-12-18T09:30:36",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:11:08.921004"
+    },
+    {
+      "id": 1215876,
+      "title": "饼房实习生",
+      "company": "The Westin Wuhan Wuchang",
+      "brand": "The Westin Wuhan Wuchang",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/6a0b592b-2acd-48cb-95bb-82ac6296592d",
+      "status": "open",
+      "cities": [
+        "武汉"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "武汉"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "餐饮学徒",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "西点相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T09:01:33",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:11:17.536207"
+    },
+    {
+      "id": 1215877,
+      "title": "实习生-餐饮部",
+      "company": "JW Marriott Hotel Wuxi",
+      "brand": "JW Marriott Hotel Wuxi",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/f31fe7f2-5110-4013-9c58-a145acb8a1bd",
+      "status": "open",
+      "cities": [
+        "无锡"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "无锡"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T08:55:10",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:11:02.267822"
+    },
+    {
+      "id": 1216581,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZYMoH30qw9u49bWXa2gHDAL.svg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=7a41ca86-05b8-4f14-9ea6-75f909625283",
+      "status": "open",
+      "cities": [
+        "三亚"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "海南",
+          "city": "三亚"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "3年",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语"
+      ],
+      "posted_at": "2026-12-18T06:50:33",
+      "first_seen_at": "2026-12-18T21:23:27.191884",
+      "last_seen_at": "2026-12-18T21:24:11.144179"
+    },
+    {
+      "id": 1215885,
+      "title": "中厨房实习生",
+      "company": "万豪",
+      "brand": "万豪",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/2a5cb02f-0b49-4493-aa4a-6f844a426114",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "餐饮学徒",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 2500,
+      "salary_max": 3000,
+      "skills": [
+        "英文会话及书面表达能力"
+      ],
+      "posted_at": "2026-12-18T06:03:11",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:10:14.520232"
+    },
+    {
+      "id": 1215892,
+      "title": "Concierge Intern 礼宾部实习生",
+      "company": "Bulgari Hotel Shanghai",
+      "brand": "Bulgari Hotel Shanghai",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/1928d027-15c8-49a4-82d5-ff2409be4383",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "礼仪/迎宾/接待",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Hotel Services",
+        "Hours of Operation",
+        "Guestroom Features and Amenities"
+      ],
+      "posted_at": "2026-12-18T03:27:21",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:10:05.257848"
+    },
+    {
+      "id": 1215895,
+      "title": "SPA Intern 水疗部实习生",
+      "company": "万豪",
+      "brand": "万豪",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/fd324a59-ba9e-4473-9126-f74d877c6753",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "美容美发",
+      "category_l3": null,
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T03:26:54",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:09:12.323371"
+    },
+    {
+      "id": 1215902,
+      "title": "员工餐厅实习生",
+      "company": "青岛威斯汀酒店",
+      "brand": "青岛威斯汀酒店",
+      "company_logo_url": null,
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/6b5e5339-c02f-47e6-9565-32ebee3b1350",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "餐饮学徒",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "专业服务"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-18T02:17:47",
+      "first_seen_at": "2026-12-18T20:05:03.440288",
+      "last_seen_at": "2026-12-18T20:09:17.505687"
+    },
+    {
+      "id": 1216003,
+      "title": "实习生（前厅）",
+      "company": "锦江酒店（中国区）",
+      "brand": "锦江酒店",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UwAFO354anr34N1Hd2aervd.ico",
+      "company_tags": [],
+      "url": "https://www.ivvajob.com/base/jinjianghotels#/positionDetail?positionId=103365&token=228f5PCY207",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前厅经理",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有前台经验、销售经验、团队管理及培训经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T20:26:53.749578",
+      "last_seen_at": "2026-12-18T20:28:42.193364"
+    },
+    {
+      "id": 1216002,
+      "title": "实习生（客房）",
+      "company": "锦江酒店（中国区）",
+      "brand": "锦江酒店",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1UwAFO354anr34N1Hd2aervd.ico",
+      "company_tags": [],
+      "url": "https://www.ivvajob.com/base/jinjianghotels#/positionDetail?positionId=103366&token=228f5PCY207",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "客房服务员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T20:26:53.749578",
+      "last_seen_at": "2026-12-18T20:27:58.576512"
+    },
     {
       "id": 1214310,
       "title": "餐饮部实习生 F&B Trianee",
@@ -51,7 +583,7 @@
       ],
       "posted_at": "2026-12-17T06:26:20",
       "first_seen_at": "2026-12-17T20:01:00.385987",
-      "last_seen_at": "2026-12-17T20:07:08.730921"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1214818,
@@ -104,7 +636,7 @@
       ],
       "posted_at": "2026-12-17T04:02:01",
       "first_seen_at": "2026-12-17T21:12:52.128260",
-      "last_seen_at": "2026-12-17T21:14:17.164248"
+      "last_seen_at": "2026-12-18T21:23:27.191884"
     },
     {
       "id": 1214324,
@@ -153,7 +685,7 @@
       "skills": [],
       "posted_at": "2026-12-17T03:13:22",
       "first_seen_at": "2026-12-17T20:01:00.385987",
-      "last_seen_at": "2026-12-17T20:06:07.826355"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1214330,
@@ -205,7 +737,7 @@
       ],
       "posted_at": "2026-12-17T02:11:18",
       "first_seen_at": "2026-12-17T20:01:00.385987",
-      "last_seen_at": "2026-12-17T20:05:11.776691"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1214331,
@@ -258,7 +790,7 @@
       ],
       "posted_at": "2026-12-17T02:09:05",
       "first_seen_at": "2026-12-17T20:01:00.385987",
-      "last_seen_at": "2026-12-17T20:05:10.931342"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1214824,
@@ -312,7 +844,7 @@
       ],
       "posted_at": "2026-12-17T01:34:46",
       "first_seen_at": "2026-12-17T21:12:52.128260",
-      "last_seen_at": "2026-12-17T21:14:12.033296"
+      "last_seen_at": "2026-12-18T21:23:27.191884"
     },
     {
       "id": 1211902,
@@ -365,7 +897,7 @@
       ],
       "posted_at": "2026-12-16T09:32:18",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211907,
@@ -419,7 +951,7 @@
       ],
       "posted_at": "2026-12-16T08:57:07",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1212804,
@@ -470,7 +1002,7 @@
       ],
       "posted_at": "2026-12-16T08:46:20",
       "first_seen_at": "2026-12-16T21:18:55.474365",
-      "last_seen_at": "2026-12-17T21:12:52.128260"
+      "last_seen_at": "2026-12-18T21:23:27.191884"
     },
     {
       "id": 1211916,
@@ -521,7 +1053,7 @@
       "skills": [],
       "posted_at": "2026-12-16T07:02:55",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211918,
@@ -570,7 +1102,7 @@
       "skills": [],
       "posted_at": "2026-12-16T06:29:56",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211922,
@@ -621,7 +1153,7 @@
       ],
       "posted_at": "2026-12-16T06:09:03",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211928,
@@ -673,7 +1205,7 @@
       ],
       "posted_at": "2026-12-16T03:23:26",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211929,
@@ -726,7 +1258,7 @@
       ],
       "posted_at": "2026-12-16T03:20:28",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211930,
@@ -775,7 +1307,7 @@
       "skills": [],
       "posted_at": "2026-12-16T03:18:49",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211931,
@@ -826,7 +1358,7 @@
       ],
       "posted_at": "2026-12-16T03:16:52",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211932,
@@ -877,7 +1409,7 @@
       ],
       "posted_at": "2026-12-16T03:13:35",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211890,
@@ -926,7 +1458,7 @@
       "skills": [],
       "posted_at": "2026-12-16T02:36:37",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211937,
@@ -975,7 +1507,7 @@
       "skills": [],
       "posted_at": "2026-12-16T01:47:37",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1211938,
@@ -1024,7 +1556,7 @@
       "skills": [],
       "posted_at": "2026-12-16T01:47:22",
       "first_seen_at": "2026-12-16T20:03:51.019105",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1212816,
@@ -1075,64 +1607,7 @@
       "skills": [],
       "posted_at": "2026-12-16T01:11:56",
       "first_seen_at": "2026-12-16T21:18:55.474365",
-      "last_seen_at": "2026-12-17T21:12:52.128260"
-    },
-    {
-      "id": 1212817,
-      "title": "实习生 - 前厅部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3ZYMoH30qw9u49bWXa2gHDAL.svg",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=3bee8c71-3265-4bbc-a011-c0719a4a5544",
-      "status": "open",
-      "cities": [
-        "嘉兴"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "嘉兴"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "商务英语",
-        "旅游管理",
-        "酒店管理"
-      ],
-      "graduation_requirement": "全日制大专及以上学历在读学生",
-      "major_requirement": "酒店管理、旅游管理、商务英语等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "普通话标准",
-        "基本的英语听说读写能力",
-        "Office办公软件的基本操作"
-      ],
-      "posted_at": "2026-12-16T00:51:34",
-      "first_seen_at": "2026-12-16T21:18:55.474365",
-      "last_seen_at": "2026-12-17T21:12:52.128260"
+      "last_seen_at": "2026-12-18T21:23:27.191884"
     },
     {
       "id": 1212261,
@@ -1181,7 +1656,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1209719,
@@ -1230,58 +1705,7 @@
       "skills": [],
       "posted_at": "2026-12-15T14:57:34",
       "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1209732,
-      "title": "万豪中餐厅实习生",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/f059ad2f-1308-4d25-b336-382f58ff82be",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "礼貌语言"
-      ],
-      "posted_at": "2026-12-15T07:35:11",
-      "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1209733,
@@ -1332,7 +1756,7 @@
       ],
       "posted_at": "2026-12-15T07:34:33",
       "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1209734,
@@ -1384,7 +1808,7 @@
       ],
       "posted_at": "2026-12-15T07:34:23",
       "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1209709,
@@ -1437,105 +1861,7 @@
       ],
       "posted_at": "2026-12-15T06:35:14",
       "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1209741,
-      "title": "饼房实习生",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/0aee31d4-ca1b-4600-a760-287c94e83067",
-      "status": "open",
-      "cities": [
-        "徐州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "徐州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "餐饮学徒",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-15T03:15:29",
-      "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1209748,
-      "title": "礼宾实习生",
-      "company": "万豪",
-      "brand": "万豪",
-      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/dd73a26a14dbe4c22b9606359b7b91cb2029210f0375ce23c87436c077c6006f.ico",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/5e9be83f-ad81-4fe3-9998-02c9f0d2d2d3",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-15T01:31:50",
-      "first_seen_at": "2026-12-15T20:05:59.617224",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1210339,
@@ -1586,7 +1912,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1207214,
@@ -1635,7 +1961,7 @@
       "skills": [],
       "posted_at": "2026-12-14T11:30:22",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207510,
@@ -1688,7 +2014,7 @@
       ],
       "posted_at": "2026-12-14T10:26:17",
       "first_seen_at": "2026-12-14T20:42:09.664753",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1207222,
@@ -1742,7 +2068,7 @@
       ],
       "posted_at": "2026-12-14T08:55:26",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207223,
@@ -1793,7 +2119,7 @@
       ],
       "posted_at": "2026-12-14T08:50:48",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207229,
@@ -1842,7 +2168,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:15:44",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207230,
@@ -1891,7 +2217,7 @@
       "skills": [],
       "posted_at": "2026-12-14T08:14:03",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207233,
@@ -1940,7 +2266,7 @@
       "skills": [],
       "posted_at": "2026-12-14T07:19:18",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207237,
@@ -1999,7 +2325,7 @@
       ],
       "posted_at": "2026-12-14T06:21:54",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207240,
@@ -2052,7 +2378,7 @@
       ],
       "posted_at": "2026-12-14T05:37:47",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207241,
@@ -2103,7 +2429,7 @@
       ],
       "posted_at": "2026-12-14T05:35:17",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207249,
@@ -2156,7 +2482,7 @@
       ],
       "posted_at": "2026-12-14T03:38:38",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1207250,
@@ -2208,7 +2534,7 @@
       "skills": [],
       "posted_at": "2026-12-14T03:17:00",
       "first_seen_at": "2026-12-14T20:03:54.784162",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1204908,
@@ -2257,7 +2583,7 @@
       "skills": [],
       "posted_at": "2026-12-11T09:12:30",
       "first_seen_at": "2026-12-11T20:36:12.183537",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1204938,
@@ -2306,7 +2632,7 @@
       "skills": [],
       "posted_at": "2026-12-11T06:19:01",
       "first_seen_at": "2026-12-11T20:36:12.183537",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1204952,
@@ -2358,7 +2684,7 @@
       ],
       "posted_at": "2026-12-11T01:41:44",
       "first_seen_at": "2026-12-11T20:36:12.183537",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202439,
@@ -2411,7 +2737,7 @@
       ],
       "posted_at": "2026-12-10T09:02:50",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202442,
@@ -2460,7 +2786,7 @@
       "skills": [],
       "posted_at": "2026-12-10T08:11:09",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202452,
@@ -2515,7 +2841,7 @@
       ],
       "posted_at": "2026-12-10T07:02:12",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202454,
@@ -2564,7 +2890,7 @@
       "skills": [],
       "posted_at": "2026-12-10T06:55:49",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202455,
@@ -2620,7 +2946,7 @@
       ],
       "posted_at": "2026-12-10T06:48:37",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202473,
@@ -2675,7 +3001,7 @@
       ],
       "posted_at": "2026-12-10T02:51:25",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202476,
@@ -2728,7 +3054,7 @@
       ],
       "posted_at": "2026-12-10T02:03:23",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202477,
@@ -2780,7 +3106,7 @@
       "skills": [],
       "posted_at": "2026-12-10T02:03:17",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1203517,
@@ -2835,7 +3161,7 @@
       ],
       "posted_at": "2026-12-10T01:39:22",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-17T22:28:21.914494"
+      "last_seen_at": "2026-12-18T22:38:33.597635"
     },
     {
       "id": 1203518,
@@ -2889,7 +3215,7 @@
       ],
       "posted_at": "2026-12-10T01:38:20",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-17T22:28:21.914494"
+      "last_seen_at": "2026-12-18T22:38:33.597635"
     },
     {
       "id": 1202483,
@@ -2938,7 +3264,7 @@
       "skills": [],
       "posted_at": "2026-12-10T01:37:14",
       "first_seen_at": "2026-12-10T20:34:20.182972",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202559,
@@ -2997,7 +3323,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-17T20:04:22.050536"
+      "last_seen_at": "2026-12-18T20:40:22.667565"
     },
     {
       "id": 1202558,
@@ -3053,7 +3379,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-17T20:04:22.050536"
+      "last_seen_at": "2026-12-18T20:40:22.667565"
     },
     {
       "id": 1200384,
@@ -3102,7 +3428,7 @@
       "skills": [],
       "posted_at": "2026-12-09T10:41:57",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200387,
@@ -3151,7 +3477,7 @@
       "skills": [],
       "posted_at": "2026-12-09T09:23:36",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200390,
@@ -3200,7 +3526,7 @@
       "skills": [],
       "posted_at": "2026-12-09T08:30:42",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200399,
@@ -3252,7 +3578,7 @@
       ],
       "posted_at": "2026-12-09T07:18:17",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200400,
@@ -3301,7 +3627,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:17:44",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200401,
@@ -3354,7 +3680,7 @@
       ],
       "posted_at": "2026-12-09T07:17:31",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200448,
@@ -3405,7 +3731,7 @@
       ],
       "posted_at": "2026-12-09T05:27:30",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200449,
@@ -3454,7 +3780,7 @@
       "skills": [],
       "posted_at": "2026-12-09T05:24:17",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200457,
@@ -3503,7 +3829,7 @@
       "skills": [],
       "posted_at": "2026-12-09T03:19:14",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200459,
@@ -3554,7 +3880,7 @@
       ],
       "posted_at": "2026-12-09T03:06:17",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200461,
@@ -3605,7 +3931,7 @@
       ],
       "posted_at": "2026-12-09T03:04:18",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200464,
@@ -3654,7 +3980,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:57:49",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200465,
@@ -3703,7 +4029,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:53:48",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200468,
@@ -3752,7 +4078,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:21:21",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200474,
@@ -3804,7 +4130,7 @@
       ],
       "posted_at": "2026-12-09T02:13:43",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200475,
@@ -3853,7 +4179,7 @@
       "skills": [],
       "posted_at": "2026-12-09T02:10:31",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200476,
@@ -3904,7 +4230,7 @@
       ],
       "posted_at": "2026-12-09T02:07:30",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1200479,
@@ -3956,7 +4282,7 @@
       ],
       "posted_at": "2026-12-09T01:58:14",
       "first_seen_at": "2026-12-09T20:37:13.968202",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1199109,
@@ -4005,7 +4331,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:29:27",
       "first_seen_at": "2026-12-09T19:23:21.157156",
-      "last_seen_at": "2026-12-17T19:15:03.418185"
+      "last_seen_at": "2026-12-18T19:15:08.111257"
     },
     {
       "id": 1204972,
@@ -4062,7 +4388,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-11T20:42:58.634515",
-      "last_seen_at": "2026-12-17T20:04:22.050536"
+      "last_seen_at": "2026-12-18T20:40:22.667565"
     },
     {
       "id": 1196687,
@@ -4111,7 +4437,7 @@
       "skills": [],
       "posted_at": "2026-12-08T09:05:40",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1197937,
@@ -4178,7 +4504,7 @@
       ],
       "posted_at": "2026-12-08T06:36:22",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1201090,
@@ -4228,7 +4554,7 @@
       ],
       "posted_at": "2026-12-08T06:10:18.731739",
       "first_seen_at": "2026-12-09T21:22:35.694850",
-      "last_seen_at": "2026-12-17T20:32:52.573501"
+      "last_seen_at": "2026-12-18T20:42:35.692503"
     },
     {
       "id": 1196700,
@@ -4284,7 +4610,7 @@
       ],
       "posted_at": "2026-12-08T05:45:13",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1196702,
@@ -4333,7 +4659,7 @@
       "skills": [],
       "posted_at": "2026-12-08T05:00:54",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1196713,
@@ -4384,7 +4710,7 @@
       ],
       "posted_at": "2026-12-08T02:22:45",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1196714,
@@ -4433,7 +4759,7 @@
       "skills": [],
       "posted_at": "2026-12-08T02:18:57",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1197938,
@@ -4488,7 +4814,7 @@
       ],
       "posted_at": "2026-12-08T01:27:31",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1196724,
@@ -4537,7 +4863,7 @@
       "skills": [],
       "posted_at": "2026-12-08T01:21:00",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1198521,
@@ -4593,7 +4919,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T21:04:18.072601",
-      "last_seen_at": "2026-12-17T21:04:21.888004"
+      "last_seen_at": "2026-12-18T21:12:23.381187"
     },
     {
       "id": 1196729,
@@ -4642,7 +4968,7 @@
       "skills": [],
       "posted_at": "2026-12-07T10:11:14",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1202764,
@@ -4693,7 +5019,7 @@
       ],
       "posted_at": "2026-12-07T05:37:13",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1196762,
@@ -4742,7 +5068,7 @@
       "skills": [],
       "posted_at": "2026-12-07T02:18:16",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1196763,
@@ -4793,7 +5119,7 @@
       ],
       "posted_at": "2026-12-07T02:15:53",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1193012,
@@ -4856,7 +5182,7 @@
       ],
       "posted_at": "2026-12-04T10:20:37",
       "first_seen_at": "2026-12-04T20:43:24.848903",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1193036,
@@ -4907,7 +5233,7 @@
       ],
       "posted_at": "2026-12-04T01:52:50",
       "first_seen_at": "2026-12-04T20:43:24.848903",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1190958,
@@ -4962,7 +5288,7 @@
       ],
       "posted_at": "2026-12-03T10:05:26",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1187896,
@@ -5011,7 +5337,7 @@
       "skills": [],
       "posted_at": "2026-12-03T07:55:13",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1188525,
@@ -5078,7 +5404,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188517,
@@ -5133,7 +5459,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1187936,
@@ -5184,7 +5510,7 @@
       ],
       "posted_at": "2026-12-02T07:17:25",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1187940,
@@ -5236,7 +5562,7 @@
       ],
       "posted_at": "2026-12-02T06:32:14",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1187941,
@@ -5287,7 +5613,7 @@
       ],
       "posted_at": "2026-12-02T06:22:48",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1187948,
@@ -5336,7 +5662,7 @@
       "skills": [],
       "posted_at": "2026-12-02T04:07:20",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1190963,
@@ -5391,7 +5717,7 @@
       ],
       "posted_at": "2026-12-02T01:37:12",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1188590,
@@ -5440,7 +5766,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188588,
@@ -5490,7 +5816,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     },
     {
       "id": 1188023,
@@ -5548,7 +5874,7 @@
       ],
       "posted_at": "2026-12-01T07:37:54",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1188024,
@@ -5599,7 +5925,7 @@
       ],
       "posted_at": "2026-12-01T07:36:25",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1188040,
@@ -5648,56 +5974,7 @@
       "skills": [],
       "posted_at": "2026-12-01T02:41:17",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1188047,
-      "title": "前厅部实习生",
-      "company": "Shanghai Marriott Hotel Parkview",
-      "brand": "Shanghai Marriott Hotel Parkview",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/aea210e9-37df-47f5-a164-c053ffc962da",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T01:34:57",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1188048,
@@ -5748,7 +6025,7 @@
       ],
       "posted_at": "2026-12-01T01:05:02",
       "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180460,
@@ -5800,7 +6077,7 @@
       ],
       "posted_at": "2026-11-30T18:25:29",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180462,
@@ -5854,7 +6131,7 @@
       ],
       "posted_at": "2026-11-30T18:06:07",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180469,
@@ -5903,7 +6180,7 @@
       "skills": [],
       "posted_at": "2026-11-30T16:45:17",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180487,
@@ -5952,7 +6229,7 @@
       "skills": [],
       "posted_at": "2026-11-30T11:30:40",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180496,
@@ -6001,7 +6278,7 @@
       "skills": [],
       "posted_at": "2026-11-30T10:11:24",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1180497,
@@ -6050,7 +6327,61 @@
       "skills": [],
       "posted_at": "2026-11-30T10:09:31",
       "first_seen_at": "2026-11-30T19:00:18.132022",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
+    },
+    {
+      "id": 1182057,
+      "title": "贵宾服务部服务员（实习生）",
+      "company": "广州白云国际机场商旅服务有限公司",
+      "brand": "广州白云国际机场商旅服务",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lAozV3ab1zv4uKue64yd2yH.png",
+      "company_tags": [],
+      "url": "https://gaazp.gdairport.com:10443/web/position?hiretype=school&id=faada5b0babd4cdaaf852dadd79c1710",
+      "status": "open",
+      "cities": [
+        "广州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "广州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "礼仪/迎宾/接待",
+      "education_min": "college",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "2027届/2028届在读。\n2027届在读。",
+      "major_requirement": "空中乘务、铁路客运服务、民航类等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "普通话标准"
+      ],
+      "posted_at": "2026-11-30T00:00:00",
+      "first_seen_at": "2026-11-30T19:59:07.173766",
+      "last_seen_at": "2026-12-18T20:48:22.513998"
     },
     {
       "id": 1179390,
@@ -6101,7 +6432,7 @@
       ],
       "posted_at": "2026-11-28T13:22:51",
       "first_seen_at": "2026-11-28T19:00:16.573667",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1179391,
@@ -6150,7 +6481,7 @@
       "skills": [],
       "posted_at": "2026-11-28T10:39:47",
       "first_seen_at": "2026-11-28T19:00:16.573667",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176468,
@@ -6199,7 +6530,7 @@
       "skills": [],
       "posted_at": "2026-11-27T19:51:35",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176469,
@@ -6248,7 +6579,7 @@
       "skills": [],
       "posted_at": "2026-11-27T19:46:16",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176500,
@@ -6297,7 +6628,7 @@
       "skills": [],
       "posted_at": "2026-11-27T13:47:59",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176520,
@@ -6349,7 +6680,7 @@
       ],
       "posted_at": "2026-11-27T11:57:44",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176532,
@@ -6398,7 +6729,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:28:07",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176536,
@@ -6447,7 +6778,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:25:40",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176543,
@@ -6496,7 +6827,7 @@
       "skills": [],
       "posted_at": "2026-11-27T11:21:45",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1176555,
@@ -6548,7 +6879,7 @@
       ],
       "posted_at": "2026-11-27T10:21:19",
       "first_seen_at": "2026-11-27T19:00:20.958260",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1173647,
@@ -6601,7 +6932,7 @@
       ],
       "posted_at": "2026-11-26T14:45:43",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1173652,
@@ -6653,7 +6984,7 @@
       ],
       "posted_at": "2026-11-26T13:44:39",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1173658,
@@ -6704,7 +7035,7 @@
       ],
       "posted_at": "2026-11-26T12:28:01",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1173668,
@@ -6753,7 +7084,7 @@
       "skills": [],
       "posted_at": "2026-11-26T10:46:00",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1174438,
@@ -6813,7 +7144,7 @@
       ],
       "posted_at": "2026-11-26T10:40:40",
       "first_seen_at": "2026-11-26T19:19:51.980084",
-      "last_seen_at": "2026-12-17T19:45:14.804848"
+      "last_seen_at": "2026-12-18T21:00:23.450599"
     },
     {
       "id": 1173672,
@@ -6865,7 +7196,7 @@
       ],
       "posted_at": "2026-11-26T10:27:27",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1173674,
@@ -6917,7 +7248,7 @@
       ],
       "posted_at": "2026-11-26T10:18:43",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166883,
@@ -6969,7 +7300,7 @@
       ],
       "posted_at": "2026-11-24T19:09:24",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166884,
@@ -7021,7 +7352,7 @@
       ],
       "posted_at": "2026-11-24T19:08:06",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166885,
@@ -7073,7 +7404,7 @@
       ],
       "posted_at": "2026-11-24T19:06:29",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1169433,
@@ -7124,7 +7455,7 @@
       ],
       "posted_at": "2026-11-24T18:55:43",
       "first_seen_at": "2026-11-24T22:05:08.164442",
-      "last_seen_at": "2026-12-17T20:32:52.573501"
+      "last_seen_at": "2026-12-18T20:42:35.692503"
     },
     {
       "id": 1166886,
@@ -7173,7 +7504,7 @@
       "skills": [],
       "posted_at": "2026-11-24T18:52:51",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166891,
@@ -7222,7 +7553,7 @@
       "skills": [],
       "posted_at": "2026-11-24T18:10:34",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166896,
@@ -7271,7 +7602,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:48:49",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166899,
@@ -7320,7 +7651,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:45:29",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166901,
@@ -7369,7 +7700,7 @@
       "skills": [],
       "posted_at": "2026-11-24T17:41:01",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1169439,
@@ -7423,7 +7754,7 @@
       ],
       "posted_at": "2026-11-24T16:58:07",
       "first_seen_at": "2026-11-24T22:06:00.436706",
-      "last_seen_at": "2026-12-17T19:18:20.506815"
+      "last_seen_at": "2026-12-18T19:19:13.725585"
     },
     {
       "id": 1166910,
@@ -7475,7 +7806,7 @@
       ],
       "posted_at": "2026-11-24T15:12:52",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166911,
@@ -7527,7 +7858,7 @@
       ],
       "posted_at": "2026-11-24T15:09:19",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166919,
@@ -7581,7 +7912,7 @@
       ],
       "posted_at": "2026-11-24T12:06:37",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1166992,
@@ -7630,7 +7961,7 @@
       "skills": [],
       "posted_at": "2026-11-24T11:31:38",
       "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163334,
@@ -7679,7 +8010,7 @@
       "skills": [],
       "posted_at": "2026-11-23T16:51:04",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163335,
@@ -7728,7 +8059,7 @@
       "skills": [],
       "posted_at": "2026-11-23T16:39:41",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163337,
@@ -7780,7 +8111,7 @@
       ],
       "posted_at": "2026-11-23T16:27:18",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163357,
@@ -7831,7 +8162,7 @@
       ],
       "posted_at": "2026-11-23T13:51:59",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163361,
@@ -7880,7 +8211,7 @@
       "skills": [],
       "posted_at": "2026-11-23T11:48:57",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163371,
@@ -7929,7 +8260,7 @@
       "skills": [],
       "posted_at": "2026-11-23T10:10:16",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1163372,
@@ -7982,7 +8313,7 @@
       ],
       "posted_at": "2026-11-23T10:08:41",
       "first_seen_at": "2026-11-23T19:00:18.917733",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1158867,
@@ -8033,7 +8364,7 @@
       ],
       "posted_at": "2026-11-20T15:20:54",
       "first_seen_at": "2026-11-20T19:00:19.146309",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1158875,
@@ -8082,159 +8413,7 @@
       "skills": [],
       "posted_at": "2026-11-20T13:25:29",
       "first_seen_at": "2026-11-20T19:00:19.146309",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1155018,
-      "title": "前厅部礼宾实习生",
-      "company": "Renaissance Shenyang West Hotel",
-      "brand": "Renaissance Shenyang West Hotel",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/02d7eca9-de38-48fb-b16f-81c058e4c820",
-      "status": "open",
-      "cities": [
-        "沈阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "沈阳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2000,
-      "salary_max": 2000,
-      "skills": [],
-      "posted_at": "2026-11-19T16:26:00",
-      "first_seen_at": "2026-11-19T19:00:17.726381",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
-    },
-    {
-      "id": 1158174,
-      "title": "客务关系助理（实习生）",
-      "company": "长隆集团",
-      "brand": "长隆集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2jwfAs3HbyZJ9AJI3lHvfj.ico",
-      "company_tags": [],
-      "url": "https://chimelong.zhiye.com/intern/detail?jobAdId=cab80d0c-1da9-4458-bf73-ce5f595332f7",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "旅游管理",
-        "酒店管理"
-      ],
-      "graduation_requirement": "学历要求：大专及以上学历，2027 届应届毕业生；",
-      "major_requirement": "专业偏好：旅游管理、酒店管理等相关专业优先，无相关工作经验亦可；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "无相关工作经验亦可",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达与应变能力",
-        "倾听",
-        "应对客诉、突发状况"
-      ],
-      "posted_at": "2026-11-19T15:41:07",
-      "first_seen_at": "2026-11-19T23:04:22.410780",
-      "last_seen_at": "2026-12-17T20:09:29.027539"
-    },
-    {
-      "id": 1154982,
-      "title": "上海虹桥凯悦嘉寓酒店招聘实习生",
-      "company": "苏州翎略企业管理服务有限公司",
-      "brand": "苏州翎略企业管理服务",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=227758934159527057",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2800,
-      "salary_max": 3500,
-      "skills": [],
-      "posted_at": "2026-11-19T00:00:00",
-      "first_seen_at": "2026-11-19T19:00:17.732661",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     }
   ]
 }
