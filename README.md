@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），共 164 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），共 163 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_service_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,7 +51,7 @@
 ## 目录
 
 - [餐饮](#餐饮)（74）
-- [酒店](#酒店)（72）
+- [酒店](#酒店)（71）
 - [汽车服务](#汽车服务)（7）
 - [维修服务](#维修服务)（5）
 - [安保服务](#安保服务)（2）
@@ -63,6 +63,7 @@
 
 | 公司 | 岗位 | 城市 | 发布日 | 截止 | 投递 |
 |---|---|---|---|---|---|
+| Sheraton Qingyuan Lion Lake Resort | 餐饮服务专家（实习生） | 清远 | 2026-12-19 | — | [投递](https://jinliqiuzhi.com/jobs/1216899.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 | Shenzhen Marriott Hotel Golden Bay | 餐饮厨房实习生（西厨房/饼房） | 深圳 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 | 万豪 | 中餐厅实习生 Chinese Restaurant Trainee | 广州 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215873.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 | The Westin Wuhan Wuchang | 饼房实习生 | 武汉 | 2026-12-18 | — | [投递](https://jinliqiuzhi.com/jobs/1215876.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
@@ -136,7 +137,6 @@
 | JW Marriott Marquis Hotel Shanghai Pudong | 西厨房实习生 | 上海 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1166992.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 | Renaissance Tianjin Lakeview Hotel | 餐饮部实习生 | 天津 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163371.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 | Nantong Marriott Hotel | 中餐厅实习生 | 南通 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163372.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
-| Renaissance Shenyang West Hotel | 西厨房实习生 | 沈阳 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158875.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE) |
 
 ## 酒店
 
@@ -213,7 +213,6 @@
 | Changzhou Marriott Hotel | 预订服务中心实习生 Reservations & AYS Trainee | 常州 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1163337.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97) |
 | Bulgari Hotel Beijing | 房务部实习生 Rooms Interns | 北京 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163357.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97) |
 | Nanning Marriott Hotel | 前台实习生 | 南宁 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1163361.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97) |
-| 珠海华发喜来登酒店 & 珠海瑞吉酒店 | 前厅部实习生 Front Office Trainee | 珠海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158867.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97) |
 
 ## 汽车服务
 
