@@ -1,7 +1,118 @@
 {
-  "updated": "2026-12-23",
-  "from": "2026-11-24",
+  "updated": "2026-12-24",
+  "from": "2026-11-25",
   "jobs": [
+    {
+      "id": 1223274,
+      "title": "实习生 - 厨房",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=a7fd2ae9-c2dc-49d5-830a-0905b4d059b7",
+      "status": "open",
+      "cities": [
+        "重庆"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "重庆",
+          "city": "重庆"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "餐饮学徒",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "食品科学与工程类",
+        "酒店管理"
+      ],
+      "graduation_requirement": "全日制大专及以上学历在读学生，烹饪工艺与营养、酒店管理、食品科学或相关专业优先。",
+      "major_requirement": "烹饪工艺与营养、酒店管理、食品科学或相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "健康证",
+        "食品安全意识",
+        "厨房卫生操作规范"
+      ],
+      "posted_at": "2026-12-23T09:12:39",
+      "first_seen_at": "2026-12-23T21:34:25.125385",
+      "last_seen_at": "2026-12-23T21:36:36.133513"
+    },
+    {
+      "id": 1222379,
+      "title": "前厅部实习生(J17781)",
+      "company": "成都东安湖馨乐庭公寓酒店",
+      "brand": "成都东安湖馨乐庭公寓酒店",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3synES3tO5Fg27qJEs1U9Gpy.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://capitaland.zhiye.com/campus/detail?jobAdId=d0532a63-5b73-4317-990d-f1e281779975",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "酒店前台",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [
+        "旅游管理类",
+        "酒店管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "大专以上学历，酒店管理、旅游类或者语言类专业毕业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "英语或日语或韩语口语和书面能力"
+      ],
+      "posted_at": "2026-12-23T02:52:54",
+      "first_seen_at": "2026-12-23T19:57:17.114729",
+      "last_seen_at": "2026-12-23T19:58:34.586906"
+    },
     {
       "id": 1220482,
       "title": "礼宾部实习生",
@@ -206,7 +317,7 @@
       ],
       "posted_at": "2026-12-21T22:40:39",
       "first_seen_at": "2026-12-22T20:52:44.982008",
-      "last_seen_at": "2026-12-22T20:57:20.696484"
+      "last_seen_at": "2026-12-23T20:35:03.886293"
     },
     {
       "id": 1218329,
@@ -460,7 +571,7 @@
       ],
       "posted_at": "2026-12-21T08:46:24",
       "first_seen_at": "2026-12-21T21:30:48.574917",
-      "last_seen_at": "2026-12-22T21:30:48.183966"
+      "last_seen_at": "2026-12-23T21:34:25.125385"
     },
     {
       "id": 1218341,
@@ -865,7 +976,7 @@
       ],
       "posted_at": "2026-12-21T02:59:01",
       "first_seen_at": "2026-12-21T21:30:48.574917",
-      "last_seen_at": "2026-12-22T21:30:48.183966"
+      "last_seen_at": "2026-12-23T21:34:25.125385"
     },
     {
       "id": 1218355,
@@ -1074,7 +1185,7 @@
       ],
       "posted_at": "2026-12-21T01:39:45",
       "first_seen_at": "2026-12-21T21:30:48.574917",
-      "last_seen_at": "2026-12-22T21:30:48.183966"
+      "last_seen_at": "2026-12-23T21:34:25.125385"
     },
     {
       "id": 1219224,
@@ -1125,7 +1236,7 @@
       ],
       "posted_at": "2026-12-21T01:36:48",
       "first_seen_at": "2026-12-21T21:30:48.574917",
-      "last_seen_at": "2026-12-22T21:30:48.183966"
+      "last_seen_at": "2026-12-23T21:34:25.125385"
     },
     {
       "id": 1217134,
@@ -1180,7 +1291,7 @@
       ],
       "posted_at": "2026-12-20T09:56:22",
       "first_seen_at": "2026-12-20T19:20:40.324209",
-      "last_seen_at": "2026-12-22T19:49:20.336534"
+      "last_seen_at": "2026-12-23T19:57:17.114729"
     },
     {
       "id": 1216899,
@@ -1436,57 +1547,6 @@
       "last_seen_at": "2026-12-22T20:05:42.523831"
     },
     {
-      "id": 1216581,
-      "title": "实习生 - 餐饮部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=7a41ca86-05b8-4f14-9ea6-75f909625283",
-      "status": "open",
-      "cities": [
-        "三亚"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "海南",
-          "city": "三亚"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "3_5",
-      "experience_requirement": "3年",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语"
-      ],
-      "posted_at": "2026-12-18T06:50:33",
-      "first_seen_at": "2026-12-18T21:23:27.191884",
-      "last_seen_at": "2026-12-22T21:30:48.183966"
-    },
-    {
       "id": 1215885,
       "title": "中厨房实习生",
       "company": "万豪",
@@ -1676,7 +1736,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-22T19:43:01.674749"
+      "last_seen_at": "2026-12-23T20:48:49.179301"
     },
     {
       "id": 1216002,
@@ -1715,7 +1775,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-22T19:43:01.674749"
+      "last_seen_at": "2026-12-23T20:48:49.179301"
     },
     {
       "id": 1214310,
@@ -2577,7 +2637,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1209733,
@@ -2784,7 +2844,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1207214,
@@ -2886,7 +2946,7 @@
       ],
       "posted_at": "2026-12-14T10:26:17",
       "first_seen_at": "2026-12-14T20:42:09.664753",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1207222,
@@ -4033,7 +4093,7 @@
       ],
       "posted_at": "2026-12-10T01:39:22",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-22T22:36:24.344315"
+      "last_seen_at": "2026-12-23T22:36:24.880657"
     },
     {
       "id": 1203518,
@@ -4087,7 +4147,7 @@
       ],
       "posted_at": "2026-12-10T01:38:20",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-22T22:36:24.344315"
+      "last_seen_at": "2026-12-23T22:36:24.880657"
     },
     {
       "id": 1202483,
@@ -4195,7 +4255,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-22T20:40:22.909112"
+      "last_seen_at": "2026-12-23T20:36:23.823086"
     },
     {
       "id": 1202558,
@@ -4251,7 +4311,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-22T20:40:22.909112"
+      "last_seen_at": "2026-12-23T20:36:23.823086"
     },
     {
       "id": 1200384,
@@ -5203,7 +5263,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:29:27",
       "first_seen_at": "2026-12-09T19:23:21.157156",
-      "last_seen_at": "2026-12-22T19:13:36.003970"
+      "last_seen_at": "2026-12-23T19:13:25.439962"
     },
     {
       "id": 1196687,
@@ -5319,7 +5379,7 @@
       ],
       "posted_at": "2026-12-08T06:36:22",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1201090,
@@ -5369,7 +5429,7 @@
       ],
       "posted_at": "2026-12-08T06:10:18.731739",
       "first_seen_at": "2026-12-09T21:22:35.694850",
-      "last_seen_at": "2026-12-22T20:58:42.696456"
+      "last_seen_at": "2026-12-23T21:12:41.770910"
     },
     {
       "id": 1196700,
@@ -5629,7 +5689,7 @@
       ],
       "posted_at": "2026-12-08T01:27:31",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1196724,
@@ -5778,7 +5838,7 @@
       ],
       "posted_at": "2026-12-07T05:37:13",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1196762,
@@ -6047,7 +6107,7 @@
       ],
       "posted_at": "2026-12-03T10:05:26",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1187896,
@@ -6163,7 +6223,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188517,
@@ -6218,7 +6278,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1187936,
@@ -6476,7 +6536,7 @@
       ],
       "posted_at": "2026-12-02T01:37:12",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-22T20:39:38.772178"
+      "last_seen_at": "2026-12-23T20:36:18.835914"
     },
     {
       "id": 1188590,
@@ -6525,7 +6585,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188588,
@@ -6575,7 +6635,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-22T20:19:18.657750"
+      "last_seen_at": "2026-12-23T20:54:23.574397"
     },
     {
       "id": 1188023,
@@ -7140,7 +7200,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:59:07.173766",
-      "last_seen_at": "2026-12-22T20:50:24.411047"
+      "last_seen_at": "2026-12-23T20:46:52.394685"
     },
     {
       "id": 1179390,
@@ -7903,7 +7963,7 @@
       ],
       "posted_at": "2026-11-26T10:40:40",
       "first_seen_at": "2026-11-26T19:19:51.980084",
-      "last_seen_at": "2026-12-22T20:52:44.982008"
+      "last_seen_at": "2026-12-23T20:35:03.886293"
     },
     {
       "id": 1173672,
@@ -8007,719 +8067,6 @@
       ],
       "posted_at": "2026-11-26T10:18:43",
       "first_seen_at": "2026-11-26T19:00:20.958302",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166883,
-      "title": "前厅部实习生",
-      "company": "Guangzhou Marriott Hotel Tianhe",
-      "brand": "Guangzhou Marriott Hotel Tianhe",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/efeb38d9-234f-4d76-a7d4-b21901d2e089",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 3000,
-      "skills": [
-        "英文流利",
-        "办公软件操作熟练"
-      ],
-      "posted_at": "2026-11-24T19:09:24",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166884,
-      "title": "为您服务专线实习生",
-      "company": "Guangzhou Marriott Hotel Tianhe",
-      "brand": "Guangzhou Marriott Hotel Tianhe",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/490d611e-5d2a-4602-b44d-443e4e227b2c",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "为宾客提供专业",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 3000,
-      "skills": [
-        "英文交流能力",
-        "办公软件操作能力"
-      ],
-      "posted_at": "2026-11-24T19:08:06",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166885,
-      "title": "健康中心实习生",
-      "company": "Guangzhou Marriott Hotel Tianhe",
-      "brand": "Guangzhou Marriott Hotel Tianhe",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/c31ca9f9-a360-4767-af80-c3a0afafb418",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 3000,
-      "skills": [
-        "英文交流能力",
-        "办公软件操作能力"
-      ],
-      "posted_at": "2026-11-24T19:06:29",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1169433,
-      "title": "茶颜-门店实习生-张家港",
-      "company": "湖南茶悦文化发展集团有限公司",
-      "brand": "湖南茶悦文化发展集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1nzuafUmPwy3qJCi1MWB4Z.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://cyys.zhiye.com/social/detail?jobAdId=4c426adc-28f5-48fd-a734-843886250ce3",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "奶茶店店员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "大专及以上学历的全日制在校大学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "从业人员健康证"
-      ],
-      "posted_at": "2026-11-24T18:55:43",
-      "first_seen_at": "2026-11-24T22:05:08.164442",
-      "last_seen_at": "2026-12-22T20:58:42.696456"
-    },
-    {
-      "id": 1166886,
-      "title": "楼层实习生",
-      "company": "Guangzhou Marriott Hotel Tianhe",
-      "brand": "Guangzhou Marriott Hotel Tianhe",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/4c737313-ebc2-4d08-91bb-b71eabeb7996",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "客房服务员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 3000,
-      "skills": [],
-      "posted_at": "2026-11-24T18:52:51",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166891,
-      "title": "中厨实习生",
-      "company": "Guangzhou Marriott Hotel Tianhe",
-      "brand": "Guangzhou Marriott Hotel Tianhe",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/3af00826-657e-4ebf-9c87-0172ec84dfae",
-      "status": "open",
-      "cities": [
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "餐饮学徒",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2600,
-      "salary_max": 3000,
-      "skills": [],
-      "posted_at": "2026-11-24T18:10:34",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166896,
-      "title": "Guest Service Trainee 宾客服务部实习生（行李员）",
-      "company": "The Ritz-Carlton Shanghai, Pudong",
-      "brand": "The Ritz-Carlton Shanghai, Pudong",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/f16da9fe-e820-412c-ab60-b1fb1076eaa9",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2800,
-      "salary_max": 3000,
-      "skills": [],
-      "posted_at": "2026-11-24T17:48:49",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166899,
-      "title": "各部门实习生",
-      "company": "Four Points by Sheraton Changsha, Meixi Lake",
-      "brand": "Four Points by Sheraton Changsha, Meixi Lake",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/66190f46-8c8a-4ba8-947c-aa74a35c2c59",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "有志在酒店行业发展的应届毕业生/实习生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2200,
-      "salary_max": 2600,
-      "skills": [],
-      "posted_at": "2026-11-24T17:45:29",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166901,
-      "title": "礼宾实习生",
-      "company": "Changsha Marriott Hotel West",
-      "brand": "Changsha Marriott Hotel West",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/4a98df1b-d230-4493-b825-78a47b6335b4",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T17:41:01",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1169439,
-      "title": "前厅部实习生(J17678)",
-      "company": "成都东安湖馨乐庭公寓酒店",
-      "brand": "成都东安湖馨乐庭公寓酒店",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3synES3tO5Fg27qJEs1U9Gpy.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://capitaland.zhiye.com/campus/detail?jobAdId=e0d6fa07-026c-4138-a983-421b4864104c",
-      "status": "open",
-      "cities": [
-        "成都"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "成都"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "旅游管理类",
-        "酒店管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "大专以上学历，酒店管理、旅游类或者语言类专业毕业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语或日语或韩语口语和书面能力"
-      ],
-      "posted_at": "2026-11-24T16:58:07",
-      "first_seen_at": "2026-11-24T22:06:00.436706",
-      "last_seen_at": "2026-12-22T19:49:20.336534"
-    },
-    {
-      "id": 1166910,
-      "title": "燃餐厅实习生",
-      "company": "Renaissance Beijing Wangfujing Hotel",
-      "brand": "Renaissance Beijing Wangfujing Hotel",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/91a3cb97-1881-4ead-9665-afc8590d9d83",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "none",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2700,
-      "salary_max": 3000,
-      "skills": [
-        "食品、酒水知识",
-        "西餐服务技能"
-      ],
-      "posted_at": "2026-11-24T15:12:52",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166911,
-      "title": "燃餐厅实习生",
-      "company": "Renaissance Beijing Wangfujing Hotel",
-      "brand": "Renaissance Beijing Wangfujing Hotel",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/db61e0b3-31aa-4281-a010-8d2a239cfb21",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 2700,
-      "salary_max": 3000,
-      "skills": [
-        "食品、酒水知识",
-        "西餐服务技能"
-      ],
-      "posted_at": "2026-11-24T15:09:19",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166919,
-      "title": "Reservation Trainee 预订部实习生",
-      "company": "Shanghai Marriott Marquis City Centre",
-      "brand": "Shanghai Marriott Marquis City Centre",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/823ef44d-0620-42c8-997f-a2b3736a347f",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": null,
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通技巧",
-        "办公软件技能",
-        "中英文口语能力",
-        "英语和中文的书写能力"
-      ],
-      "posted_at": "2026-11-24T12:06:37",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1166992,
-      "title": "西厨房实习生",
-      "company": "JW Marriott Marquis Hotel Shanghai Pudong",
-      "brand": "JW Marriott Marquis Hotel Shanghai Pudong",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/20eac641-d31a-4830-874b-9ca131c31161",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "餐饮学徒",
-      "education_min": "college",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "确保制服和个人形象整洁、专业",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-24T11:31:38",
-      "first_seen_at": "2026-11-24T19:00:19.545780",
       "last_seen_at": "2026-12-22T20:05:42.523831"
     }
   ]
