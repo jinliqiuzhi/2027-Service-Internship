@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **143** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **141** 个，每天自动更新。
 
-最近更新：**2026-12-27**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>143</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>141</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">
@@ -31,7 +31,7 @@
 ## 目录
 
 - [餐饮](#餐饮)（64）
-- [酒店](#酒店)（64）
+- [酒店](#酒店)（62）
 - [汽车服务](#汽车服务)（7）
 - [维修服务](#维修服务)（4）
 - [零售](#零售)（2）
@@ -172,8 +172,6 @@
 | **The Westin Hefei** | **[Trainee 实习生](https://jinliqiuzhi.com/jobs/1180487.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 合肥 | 2026-11-30 | — |
 | **Sheraton Guilin Hotel** | **[客房部实习生](https://jinliqiuzhi.com/jobs/1180497.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 桂林 | 2026-11-30 | — |
 | **广州白云国际机场商旅服务** | **[贵宾服务部服务员（实习生）](https://jinliqiuzhi.com/jobs/1182057.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 广州 | 2026-11-30 | — |
-| **Suining Marriott Hotel** | **[礼宾实习生 Concierge Trainee](https://jinliqiuzhi.com/jobs/1179390.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 遂宁 | 2026-11-28 | — |
-| **Sheraton Luoyang Hotel** | **[Front Desk Trainee前台实习生](https://jinliqiuzhi.com/jobs/1179391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 洛阳 | 2026-11-28 | — |
 
 ## 汽车服务
 
