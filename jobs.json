@@ -1,7 +1,282 @@
 {
-  "updated": "2026-12-28",
-  "from": "2026-11-29",
+  "updated": "2026-12-29",
+  "from": "2026-11-30",
   "jobs": [
+    {
+      "id": 1228907,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/social/detail?jobAdId=92d1e0ba-fe86-46b5-bc9f-844cd78b331f",
+      "status": "open",
+      "cities": [
+        "大理白族自治州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "云南",
+          "city": "大理白族自治州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "旅游管理",
+        "酒店管理"
+      ],
+      "graduation_requirement": "全日制中专、技校或职高及以上学历在读学生，旅游管理、酒店管理、烹饪工艺或相关专业优先。",
+      "major_requirement": "旅游管理、酒店管理、烹饪工艺或相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "健康证"
+      ],
+      "posted_at": "2026-12-28T07:49:05",
+      "first_seen_at": "2026-12-28T21:37:18.825964",
+      "last_seen_at": "2026-12-28T21:39:17.420318"
+    },
+    {
+      "id": 1228911,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=328d944f-035e-4563-a17e-cc48bfcb47da",
+      "status": "open",
+      "cities": [
+        "南京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "食品科学与工程",
+        "旅游管理",
+        "酒店管理"
+      ],
+      "graduation_requirement": "全日制大专及以上学历在校学生，酒店管理、旅游管理、餐饮服务与管理、食品科学与工程等相关专业优先；",
+      "major_requirement": "全日制大专及以上学历在校学生，酒店管理、旅游管理、餐饮服务与管理、食品科学与工程等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力"
+      ],
+      "posted_at": "2026-12-28T06:04:37",
+      "first_seen_at": "2026-12-28T21:37:18.825964",
+      "last_seen_at": "2026-12-28T21:38:11.538031"
+    },
+    {
+      "id": 1228915,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=e113042d-c58f-4943-a041-cbd1b684bf51",
+      "status": "open",
+      "cities": [
+        "汕尾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "汕尾"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "烹饪与营养教育",
+        "酒店管理"
+      ],
+      "graduation_requirement": "正规院校在读学生",
+      "major_requirement": "酒店管理、旅游服务、烹饪等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通能力",
+        "健康证"
+      ],
+      "posted_at": "2026-12-28T05:24:48",
+      "first_seen_at": "2026-12-28T21:37:18.825964",
+      "last_seen_at": "2026-12-28T21:38:17.471175"
+    },
+    {
+      "id": 1228916,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=11e30906-1862-4dbd-b8a8-c58ef5e8f104",
+      "status": "open",
+      "cities": [
+        "汕尾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "汕尾"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "烹饪与营养教育",
+        "酒店管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "中专、技校或职高及以上学历，酒店管理、旅游服务、烹饪等相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "健康证"
+      ],
+      "posted_at": "2026-12-28T05:20:10",
+      "first_seen_at": "2026-12-28T21:37:18.825964",
+      "last_seen_at": "2026-12-28T21:38:23.112858"
+    },
+    {
+      "id": 1228917,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=0d5a49d7-7c72-4a6b-b1c0-85bfe59f9a7f",
+      "status": "open",
+      "cities": [
+        "汕尾"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "汕尾"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "旅游管理",
+        "酒店管理"
+      ],
+      "graduation_requirement": "全日制中专、技校、职高或大专及以上学历的在校学生，专业不限，酒店管理、旅游管理、餐饮服务等相关专业优先。",
+      "major_requirement": "专业不限，酒店管理、旅游管理、餐饮服务等相关专业优先。",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "服务意识",
+        "沟通能力",
+        "健康证"
+      ],
+      "posted_at": "2026-12-28T05:17:32",
+      "first_seen_at": "2026-12-28T21:37:18.825964",
+      "last_seen_at": "2026-12-28T21:38:15.249918"
+    },
     {
       "id": 1226205,
       "title": "CY-门店实习生-张家港",
@@ -50,262 +325,7 @@
       ],
       "posted_at": "2026-12-25T08:30:26",
       "first_seen_at": "2026-12-25T20:44:11.188445",
-      "last_seen_at": "2026-12-27T20:36:10.556051"
-    },
-    {
-      "id": 1226669,
-      "title": "实习生 - 餐饮部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=0b3c0fed-6d73-4e77-a2a1-3987f924f6d7",
-      "status": "open",
-      "cities": [
-        "玉溪"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "云南",
-          "city": "玉溪"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语"
-      ],
-      "posted_at": "2026-12-25T08:02:55",
-      "first_seen_at": "2026-12-25T21:27:18.417133",
-      "last_seen_at": "2026-12-27T21:19:10.805055"
-    },
-    {
-      "id": 1226670,
-      "title": "实习生 - 前厅部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=1cb51558-fbc2-44f8-9920-26b2a10df1bc",
-      "status": "open",
-      "cities": [
-        "玉溪"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "云南",
-          "city": "玉溪"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通和人际交往能力",
-        "英语熟练"
-      ],
-      "posted_at": "2026-12-25T08:00:39",
-      "first_seen_at": "2026-12-25T21:27:18.417133",
-      "last_seen_at": "2026-12-27T21:19:10.805055"
-    },
-    {
-      "id": 1226673,
-      "title": "实习生 - 水疗及健身中心",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=c0289adc-f8e8-48ca-99d1-3ac55e391f22",
-      "status": "open",
-      "cities": [
-        "玉溪"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "云南",
-          "city": "玉溪"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": "在读学生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通和人际交往能力",
-        "英语熟练"
-      ],
-      "posted_at": "2026-12-25T07:09:04",
-      "first_seen_at": "2026-12-25T21:27:18.417133",
-      "last_seen_at": "2026-12-27T21:19:10.805055"
-    },
-    {
-      "id": 1226677,
-      "title": "实习生 - 前厅部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=e73b24b7-c258-4a51-9ce4-37cc6504fbd1",
-      "status": "open",
-      "cities": [
-        "三亚"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "海南",
-          "city": "三亚"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": "none",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-25T05:30:43",
-      "first_seen_at": "2026-12-25T21:27:18.417133",
-      "last_seen_at": "2026-12-27T21:19:10.805055"
-    },
-    {
-      "id": 1226683,
-      "title": "实习生 - 餐饮部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=e88c26cb-4964-4aab-8109-ad925df542e9",
-      "status": "open",
-      "cities": [
-        "三亚"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "海南",
-          "city": "三亚"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "餐饮学徒",
-      "education_min": "college",
-      "years_min": 1,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "1_3",
-      "experience_requirement": "至少在五星级酒店或高标准的独立餐厅担任厨师或实习生 1 年。",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "国际美食"
-      ],
-      "posted_at": "2026-12-25T03:15:38",
-      "first_seen_at": "2026-12-25T21:27:18.417133",
-      "last_seen_at": "2026-12-27T21:19:10.805055"
+      "last_seen_at": "2026-12-28T21:06:29.797914"
     },
     {
       "id": 1222379,
@@ -360,7 +380,7 @@
       ],
       "posted_at": "2026-12-23T02:52:54",
       "first_seen_at": "2026-12-23T19:57:17.114729",
-      "last_seen_at": "2026-12-27T19:25:14.882394"
+      "last_seen_at": "2026-12-28T19:55:19.817535"
     },
     {
       "id": 1220482,
@@ -566,7 +586,7 @@
       ],
       "posted_at": "2026-12-21T22:40:39",
       "first_seen_at": "2026-12-22T20:52:44.982008",
-      "last_seen_at": "2026-12-27T19:33:17.514498"
+      "last_seen_at": "2026-12-28T21:04:31.990286"
     },
     {
       "id": 1218329,
@@ -1333,7 +1353,7 @@
       ],
       "posted_at": "2026-12-20T09:56:22",
       "first_seen_at": "2026-12-20T19:20:40.324209",
-      "last_seen_at": "2026-12-27T19:25:14.882394"
+      "last_seen_at": "2026-12-28T19:55:19.817535"
     },
     {
       "id": 1216899,
@@ -1778,7 +1798,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-27T20:57:13.007614"
+      "last_seen_at": "2026-12-28T20:52:55.475392"
     },
     {
       "id": 1216002,
@@ -1817,7 +1837,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-27T20:57:13.007614"
+      "last_seen_at": "2026-12-28T20:52:55.475392"
     },
     {
       "id": 1214310,
@@ -2679,7 +2699,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1209733,
@@ -2886,7 +2906,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1207214,
@@ -2988,7 +3008,7 @@
       ],
       "posted_at": "2026-12-14T10:26:17",
       "first_seen_at": "2026-12-14T20:42:09.664753",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1207222,
@@ -4135,7 +4155,7 @@
       ],
       "posted_at": "2026-12-10T01:39:22",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-27T22:38:24.871202"
+      "last_seen_at": "2026-12-28T22:36:28.746560"
     },
     {
       "id": 1203518,
@@ -4189,7 +4209,7 @@
       ],
       "posted_at": "2026-12-10T01:38:20",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-27T22:38:24.871202"
+      "last_seen_at": "2026-12-28T22:36:28.746560"
     },
     {
       "id": 1202483,
@@ -4297,7 +4317,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-27T20:44:24.850774"
+      "last_seen_at": "2026-12-28T20:42:43.257176"
     },
     {
       "id": 1202558,
@@ -4353,7 +4373,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-27T20:44:24.850774"
+      "last_seen_at": "2026-12-28T20:42:43.257176"
     },
     {
       "id": 1200384,
@@ -5305,7 +5325,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:29:27",
       "first_seen_at": "2026-12-09T19:23:21.157156",
-      "last_seen_at": "2026-12-27T19:17:27.937429"
+      "last_seen_at": "2026-12-28T19:09:11.969779"
     },
     {
       "id": 1196687,
@@ -5421,7 +5441,7 @@
       ],
       "posted_at": "2026-12-08T06:36:22",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1201090,
@@ -5471,7 +5491,7 @@
       ],
       "posted_at": "2026-12-08T06:10:18.731739",
       "first_seen_at": "2026-12-09T21:22:35.694850",
-      "last_seen_at": "2026-12-27T20:36:10.556051"
+      "last_seen_at": "2026-12-28T21:06:29.797914"
     },
     {
       "id": 1196700,
@@ -5731,7 +5751,7 @@
       ],
       "posted_at": "2026-12-08T01:27:31",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1196724,
@@ -5880,7 +5900,7 @@
       ],
       "posted_at": "2026-12-07T05:37:13",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1196762,
@@ -6149,7 +6169,7 @@
       ],
       "posted_at": "2026-12-03T10:05:26",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1187896,
@@ -6265,14 +6285,14 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188517,
       "title": "BA实习生（沈阳铁西）",
       "company": "利戴工业技术服务（上海）有限公司",
       "brand": "利戴工业技术服务",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3uJOsw3KssWs2IKNYiLc4OP.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/145BvFD82KZ3chYHk48aAVQ.png",
       "company_tags": [
         "foreign"
       ],
@@ -6320,7 +6340,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1187936,
@@ -6578,7 +6598,7 @@
       ],
       "posted_at": "2026-12-02T01:37:12",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-27T22:18:27.651519"
+      "last_seen_at": "2026-12-28T20:32:19.321264"
     },
     {
       "id": 1188590,
@@ -6627,7 +6647,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188588,
@@ -6677,7 +6697,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-27T21:00:34.052743"
+      "last_seen_at": "2026-12-28T20:58:36.149212"
     },
     {
       "id": 1188023,
@@ -7242,7 +7262,7 @@
       ],
       "posted_at": "2026-11-30T00:00:00",
       "first_seen_at": "2026-11-30T19:59:07.173766",
-      "last_seen_at": "2026-12-27T20:52:23.896082"
+      "last_seen_at": "2026-12-28T20:52:23.986981"
     }
   ]
 }

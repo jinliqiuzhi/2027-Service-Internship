@@ -2,7 +2,7 @@
 
 最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **141** 个，每天自动更新。
 
-最近更新：**2026-12-28**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-29**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [餐饮](#餐饮)（64）
-- [酒店](#酒店)（62）
+- [餐饮](#餐饮)（67）
+- [酒店](#酒店)（59）
 - [汽车服务](#汽车服务)（7）
 - [维修服务](#维修服务)（4）
 - [零售](#零售)（2）
@@ -41,9 +41,12 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **希尔顿** | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 大理白族自治州 | 2026-12-28 | — |
+| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228911.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 南京 | 2026-12-28 | — |
+| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228915.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 汕尾 | 2026-12-28 | — |
+| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228916.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 汕尾 | 2026-12-28 | — |
+| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228917.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 汕尾 | 2026-12-28 | — |
 | **湖南茶悦文化发展集团** | **[CY-门店实习生-张家港](https://jinliqiuzhi.com/jobs/1226205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 苏州 | 2026-12-25 | — |
-| **希尔顿** | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1226669.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 玉溪 | 2026-12-25 | — |
-| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1226683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 三亚 | 2026-12-25 | — |
 | **Zhuhai Marriott Hotel Jinwan** | **[餐饮部实习生 Trainee](https://jinliqiuzhi.com/jobs/1220495.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 珠海 | 2026-12-22 | — |
 | **Courtyard by Marriott Shenzhen Bao'an** | **[Pavilion Restaurant Trainee 万荟轩实习生](https://jinliqiuzhi.com/jobs/1218330.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳 | 2026-12-21 | — |
 | **JW Marriott Hotel Taiyuan** | **[餐饮厨房实习生](https://jinliqiuzhi.com/jobs/1218332.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 太原 | 2026-12-21 | — |
@@ -110,9 +113,6 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **希尔顿** | **[实习生 - 前厅部](https://jinliqiuzhi.com/jobs/1226670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 玉溪 | 2026-12-25 | — |
-| ↳ | **[实习生 - 水疗及健身中心](https://jinliqiuzhi.com/jobs/1226673.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 玉溪 | 2026-12-25 | — |
-| ↳ | **[实习生 - 前厅部](https://jinliqiuzhi.com/jobs/1226677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 三亚 | 2026-12-25 | — |
 | **成都东安湖馨乐庭公寓酒店** | **[前厅部实习生(J17781)](https://jinliqiuzhi.com/jobs/1222379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 成都 | 2026-12-23 | — |
 | **深圳福朋喜来登酒店** | **[礼宾部实习生](https://jinliqiuzhi.com/jobs/1220482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 深圳 | 2026-12-22 | — |
 | **Sheraton Chengdu Pidu** | **[宾客服务中心实习生](https://jinliqiuzhi.com/jobs/1220491.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 成都 | 2026-12-22 | — |
