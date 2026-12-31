@@ -1,7 +1,163 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232203,
+      "title": "门店实习生",
+      "company": "湖南茶悦文化发展集团有限公司",
+      "brand": "湖南茶悦文化发展集团",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://cyys.zhiye.com/social/detail?jobAdId=125eda3c-78eb-43ef-a669-537434d507af",
+      "status": "open",
+      "cities": [
+        "长沙"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "长沙"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "奶茶店店员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售",
+        "食品/农业"
+      ],
+      "majors": [],
+      "graduation_requirement": "大专及以上学历的全日制在校大学生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "从业人员健康证"
+      ],
+      "posted_at": "2026-12-30T10:39:54",
+      "first_seen_at": "2026-12-30T20:41:36.830707",
+      "last_seen_at": "2026-12-30T20:42:08.700945"
+    },
+    {
+      "id": 1232794,
+      "title": "实习生 - 客房部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/social/detail?jobAdId=bcb5d351-c801-4816-bafa-c218d0546479",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "酒店",
+      "category_l3": "客房服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [
+        "旅游管理",
+        "酒店管理"
+      ],
+      "graduation_requirement": "全日制大专及以上在读学生",
+      "major_requirement": "酒店管理、旅游管理等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "沟通表达能力",
+        "普通话标准"
+      ],
+      "posted_at": "2026-12-30T07:19:19",
+      "first_seen_at": "2026-12-30T21:25:01.988657",
+      "last_seen_at": "2026-12-30T21:26:11.767701"
+    },
+    {
+      "id": 1232797,
+      "title": "实习生 - 餐饮部",
+      "company": "希尔顿",
+      "brand": "希尔顿",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=2af55965-9eb5-4064-b5ee-e3db82959732",
+      "status": "open",
+      "cities": [
+        "大理白族自治州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "云南",
+          "city": "大理白族自治州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "服务业",
+      "subcategory": "餐饮",
+      "category_l3": "服务员",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "3_5",
+      "experience_requirement": "3年",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语"
+      ],
+      "posted_at": "2026-12-30T05:59:42",
+      "first_seen_at": "2026-12-30T21:25:01.988657",
+      "last_seen_at": "2026-12-30T21:26:05.982750"
+    },
     {
       "id": 1230810,
       "title": "实习生 - 前厅部",
@@ -52,7 +208,7 @@
       ],
       "posted_at": "2026-12-29T07:09:20",
       "first_seen_at": "2026-12-29T21:38:37.370031",
-      "last_seen_at": "2026-12-29T21:40:27.100041"
+      "last_seen_at": "2026-12-30T21:25:01.988657"
     },
     {
       "id": 1230816,
@@ -106,7 +262,7 @@
       ],
       "posted_at": "2026-12-29T02:57:32",
       "first_seen_at": "2026-12-29T21:38:37.370031",
-      "last_seen_at": "2026-12-29T21:40:13.211927"
+      "last_seen_at": "2026-12-30T21:25:01.988657"
     },
     {
       "id": 1228907,
@@ -161,121 +317,11 @@
       ],
       "posted_at": "2026-12-28T07:49:05",
       "first_seen_at": "2026-12-28T21:37:18.825964",
-      "last_seen_at": "2026-12-29T21:38:37.370031"
-    },
-    {
-      "id": 1228911,
-      "title": "实习生 - 餐饮部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=328d944f-035e-4563-a17e-cc48bfcb47da",
-      "status": "open",
-      "cities": [
-        "南京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "食品科学与工程",
-        "旅游管理",
-        "酒店管理"
-      ],
-      "graduation_requirement": "全日制大专及以上学历在校学生，酒店管理、旅游管理、餐饮服务与管理、食品科学与工程等相关专业优先；",
-      "major_requirement": "全日制大专及以上学历在校学生，酒店管理、旅游管理、餐饮服务与管理、食品科学与工程等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-12-28T06:04:37",
-      "first_seen_at": "2026-12-28T21:37:18.825964",
-      "last_seen_at": "2026-12-29T21:38:37.370031"
-    },
-    {
-      "id": 1228915,
-      "title": "实习生 - 餐饮部",
-      "company": "希尔顿",
-      "brand": "希尔顿",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/28EfEV2KNvRfOgkUE3Qgt3k.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://hilton.zhiye.com/campus/detail?jobAdId=e113042d-c58f-4943-a041-cbd1b684bf51",
-      "status": "open",
-      "cities": [
-        "汕尾"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "汕尾"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "服务员",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "烹饪与营养教育",
-        "酒店管理"
-      ],
-      "graduation_requirement": "正规院校在读学生",
-      "major_requirement": "酒店管理、旅游服务、烹饪等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通能力",
-        "健康证"
-      ],
-      "posted_at": "2026-12-28T05:24:48",
-      "first_seen_at": "2026-12-28T21:37:18.825964",
-      "last_seen_at": "2026-12-29T21:38:37.370031"
+      "last_seen_at": "2026-12-30T21:25:01.988657"
     },
     {
       "id": 1226205,
-      "title": "CY-门店实习生-张家港",
+      "title": "茶颜-门店实习生-张家港",
       "company": "湖南茶悦文化发展集团有限公司",
       "brand": "湖南茶悦文化发展集团",
       "company_logo_url": null,
@@ -321,7 +367,7 @@
       ],
       "posted_at": "2026-12-25T08:30:26",
       "first_seen_at": "2026-12-25T20:44:11.188445",
-      "last_seen_at": "2026-12-29T20:56:47.368596"
+      "last_seen_at": "2026-12-30T20:42:55.782423"
     },
     {
       "id": 1222379,
@@ -376,7 +422,7 @@
       ],
       "posted_at": "2026-12-23T02:52:54",
       "first_seen_at": "2026-12-23T19:57:17.114729",
-      "last_seen_at": "2026-12-29T19:27:34.907472"
+      "last_seen_at": "2026-12-30T19:23:26.510022"
     },
     {
       "id": 1220482,
@@ -582,7 +628,7 @@
       ],
       "posted_at": "2026-12-21T22:40:39",
       "first_seen_at": "2026-12-22T20:52:44.982008",
-      "last_seen_at": "2026-12-29T20:49:04.791982"
+      "last_seen_at": "2026-12-30T21:10:27.013661"
     },
     {
       "id": 1218329,
@@ -1349,7 +1395,7 @@
       ],
       "posted_at": "2026-12-20T09:56:22",
       "first_seen_at": "2026-12-20T19:20:40.324209",
-      "last_seen_at": "2026-12-29T19:27:34.907472"
+      "last_seen_at": "2026-12-30T19:23:26.510022"
     },
     {
       "id": 1216899,
@@ -1794,7 +1840,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-29T21:06:24.741017"
+      "last_seen_at": "2026-12-30T19:39:16.056788"
     },
     {
       "id": 1216002,
@@ -1833,7 +1879,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:26:53.749578",
-      "last_seen_at": "2026-12-29T21:06:24.741017"
+      "last_seen_at": "2026-12-30T19:39:16.056788"
     },
     {
       "id": 1214310,
@@ -2695,7 +2741,7 @@
       ],
       "posted_at": "2026-12-15T16:00:00",
       "first_seen_at": "2026-12-16T20:33:03.492327",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1209733,
@@ -2902,7 +2948,7 @@
       "skills": [],
       "posted_at": "2026-12-14T16:00:00",
       "first_seen_at": "2026-12-15T20:56:57.242570",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1207214,
@@ -3004,7 +3050,7 @@
       ],
       "posted_at": "2026-12-14T10:26:17",
       "first_seen_at": "2026-12-14T20:42:09.664753",
-      "last_seen_at": "2026-12-29T20:35:31.799215"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     },
     {
       "id": 1207222,
@@ -4151,7 +4197,7 @@
       ],
       "posted_at": "2026-12-10T01:39:22",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-29T22:41:33.740572"
+      "last_seen_at": "2026-12-30T22:36:41.279719"
     },
     {
       "id": 1203518,
@@ -4205,7 +4251,7 @@
       ],
       "posted_at": "2026-12-10T01:38:20",
       "first_seen_at": "2026-12-11T10:31:01.546294",
-      "last_seen_at": "2026-12-29T22:41:33.740572"
+      "last_seen_at": "2026-12-30T22:36:41.279719"
     },
     {
       "id": 1202483,
@@ -4313,7 +4359,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-29T20:46:24.291100"
+      "last_seen_at": "2026-12-30T20:44:23.483199"
     },
     {
       "id": 1202558,
@@ -4369,7 +4415,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-29T20:46:24.291100"
+      "last_seen_at": "2026-12-30T20:44:23.483199"
     },
     {
       "id": 1200384,
@@ -5321,7 +5367,7 @@
       "skills": [],
       "posted_at": "2026-12-09T01:29:27",
       "first_seen_at": "2026-12-09T19:23:21.157156",
-      "last_seen_at": "2026-12-29T19:09:07.653860"
+      "last_seen_at": "2026-12-30T19:09:46.194396"
     },
     {
       "id": 1196687,
@@ -5437,7 +5483,7 @@
       ],
       "posted_at": "2026-12-08T06:36:22",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-29T20:35:31.799215"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     },
     {
       "id": 1201090,
@@ -5487,7 +5533,7 @@
       ],
       "posted_at": "2026-12-08T06:10:18.731739",
       "first_seen_at": "2026-12-09T21:22:35.694850",
-      "last_seen_at": "2026-12-29T20:56:47.368596"
+      "last_seen_at": "2026-12-30T20:41:36.830707"
     },
     {
       "id": 1196700,
@@ -5747,7 +5793,7 @@
       ],
       "posted_at": "2026-12-08T01:27:31",
       "first_seen_at": "2026-12-08T20:24:59.312132",
-      "last_seen_at": "2026-12-29T20:35:31.799215"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     },
     {
       "id": 1196724,
@@ -5896,7 +5942,7 @@
       ],
       "posted_at": "2026-12-07T05:37:13",
       "first_seen_at": "2026-12-10T21:06:57.578150",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1196762,
@@ -6165,7 +6211,7 @@
       ],
       "posted_at": "2026-12-03T10:05:26",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-29T20:35:31.799215"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     },
     {
       "id": 1187896,
@@ -6281,7 +6327,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1188517,
@@ -6336,7 +6382,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1187936,
@@ -6594,315 +6640,7 @@
       ],
       "posted_at": "2026-12-02T01:37:12",
       "first_seen_at": "2026-12-03T19:08:49.199510",
-      "last_seen_at": "2026-12-29T20:35:31.799215"
-    },
-    {
-      "id": 1188590,
-      "title": "宁波鼎赞酒店招聘实习生",
-      "company": "苏州翎略企业管理服务有限公司",
-      "brand": "苏州翎略企业管理服务",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229652599198978042",
-      "status": "open",
-      "cities": [
-        "宁波"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "宁波"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 3500,
-      "skills": [
-        "服务意识和待客之道"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1188588,
-      "title": "德清木可町文旅招聘实习生",
-      "company": "苏州翎略企业管理服务有限公司",
-      "brand": "苏州翎略企业管理服务",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=229653211013713914",
-      "status": "open",
-      "cities": [
-        "湖州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "湖州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在校生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 3000,
-      "salary_max": 3500,
-      "skills": [
-        "服务意识",
-        "待客之道"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T17:55:16.779765",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
-    },
-    {
-      "id": 1188023,
-      "title": "FO Trainee 前厅部实习生",
-      "company": "JW Marriott Hotel Hangzhou",
-      "brand": "JW Marriott Hotel Hangzhou",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/73ebedcc-b19c-42c0-aa82-beb61fbce9a3",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "酒店前台",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "基本计算",
-        "英语普通话口语",
-        "英语书写能力",
-        "沟通能力",
-        "办公室软件使用",
-        "口头及书面英语",
-        "计算机知识",
-        "文件管理知识"
-      ],
-      "posted_at": "2026-12-01T07:37:54",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1188024,
-      "title": "Housekeeping Trainee客房部实习生",
-      "company": "JW Marriott Hotel Hangzhou",
-      "brand": "JW Marriott Hotel Hangzhou",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/07114f48-2459-4a2b-9a36-38c64c62d140",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "翻译"
-      ],
-      "posted_at": "2026-12-01T07:36:25",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1188040,
-      "title": "西厨实习生",
-      "company": "Lishui Marriott Hotel",
-      "brand": "Lishui Marriott Hotel",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/069bbc2d-610e-4694-9013-29dc18f4348d",
-      "status": "open",
-      "cities": [
-        "丽水"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "丽水"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "餐饮",
-      "category_l3": "餐饮学徒",
-      "education_min": "none",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "学历不限，工作经验不限，年龄不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-01T02:41:17",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
-    },
-    {
-      "id": 1188048,
-      "title": "礼宾实习生",
-      "company": "Sheraton Qingdao Jiaozhou Hotel",
-      "brand": "Sheraton Qingdao Jiaozhou Hotel",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/marriott/141002#/job/9f29bf5c-709f-499c-94b1-e40baff376e1",
-      "status": "open",
-      "cities": [
-        "青岛"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "青岛"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "服务业",
-      "subcategory": "酒店",
-      "category_l3": "礼仪/迎宾/接待",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语简单日常会话"
-      ],
-      "posted_at": "2026-12-01T01:05:02",
-      "first_seen_at": "2026-12-03T17:50:37.302515",
-      "last_seen_at": "2026-12-22T20:05:42.523831"
+      "last_seen_at": "2026-12-30T20:31:06.100171"
     }
   ]
 }

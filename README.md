@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **134** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **129** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>134</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>129</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">
@@ -30,8 +30,8 @@
 
 ## 目录
 
-- [餐饮](#餐饮)（64）
-- [酒店](#酒店)（56）
+- [餐饮](#餐饮)（63）
+- [酒店](#酒店)（52）
 - [汽车服务](#汽车服务)（7）
 - [维修服务](#维修服务)（4）
 - [零售](#零售)（2）
@@ -41,10 +41,10 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **希尔顿** | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 大理白族自治州 | 2026-12-28 | — |
-| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228911.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 南京 | 2026-12-28 | — |
-| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228915.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 汕尾 | 2026-12-28 | — |
-| **湖南茶悦文化发展集团** | **[CY-门店实习生-张家港](https://jinliqiuzhi.com/jobs/1226205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 苏州 | 2026-12-25 | — |
+| **湖南茶悦文化发展集团** | **[门店实习生](https://jinliqiuzhi.com/jobs/1232203.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 长沙 | 2026-12-30 | — |
+| **希尔顿** | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1232797.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 大理白族自治州 | 2026-12-30 | — |
+| ↳ | **[实习生 - 餐饮部](https://jinliqiuzhi.com/jobs/1228907.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 大理白族自治州 | 2026-12-28 | — |
+| **湖南茶悦文化发展集团** | **[茶颜-门店实习生-张家港](https://jinliqiuzhi.com/jobs/1226205.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 苏州 | 2026-12-25 | — |
 | **Zhuhai Marriott Hotel Jinwan** | **[餐饮部实习生 Trainee](https://jinliqiuzhi.com/jobs/1220495.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 珠海 | 2026-12-22 | — |
 | **Courtyard by Marriott Shenzhen Bao'an** | **[Pavilion Restaurant Trainee 万荟轩实习生](https://jinliqiuzhi.com/jobs/1218330.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳 | 2026-12-21 | — |
 | **JW Marriott Hotel Taiyuan** | **[餐饮厨房实习生](https://jinliqiuzhi.com/jobs/1218332.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 太原 | 2026-12-21 | — |
@@ -104,13 +104,13 @@
 | **深圳市正君餐饮管理顾问** | **[木屋烧烤门店实习生](https://jinliqiuzhi.com/jobs/1188525.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 深圳、北京、上海 | 2026-12-03 | — |
 | **Sheraton Grand Zhengzhou Hotel** | **[餐饮部实习生](https://jinliqiuzhi.com/jobs/1187936.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 郑州 | 2026-12-02 | — |
 | **Guangzhou Marriott Hotel Nansha** | **[F&B Trainee 餐饮部实习生](https://jinliqiuzhi.com/jobs/1187941.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 广州 | 2026-12-02 | — |
-| **Lishui Marriott Hotel** | **[西厨实习生](https://jinliqiuzhi.com/jobs/1188040.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 丽水 | 2026-12-01 | — |
 
 ## 酒店
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **希尔顿** | **[实习生 - 前厅部](https://jinliqiuzhi.com/jobs/1230810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 温州 | 2026-12-29 | — |
+| **希尔顿** | **[实习生 - 客房部](https://jinliqiuzhi.com/jobs/1232794.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 上海 | 2026-12-30 | — |
+| ↳ | **[实习生 - 前厅部](https://jinliqiuzhi.com/jobs/1230810.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 温州 | 2026-12-29 | — |
 | ↳ | **[实习生 - 客房部](https://jinliqiuzhi.com/jobs/1230816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 合肥 | 2026-12-29 | — |
 | **成都东安湖馨乐庭公寓酒店** | **[前厅部实习生(J17781)](https://jinliqiuzhi.com/jobs/1222379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 成都 | 2026-12-23 | — |
 | **深圳福朋喜来登酒店** | **[礼宾部实习生](https://jinliqiuzhi.com/jobs/1220482.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 深圳 | 2026-12-22 | — |
@@ -161,11 +161,6 @@
 | **Guangzhou Marriott Hotel Nansha** | **[Housekeeping Trainee 客房部实习生](https://jinliqiuzhi.com/jobs/1196762.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 广州 | 2026-12-07 | — |
 | **Four Points by Sheraton Wuhan, Jiangxia** | **[实习生](https://jinliqiuzhi.com/jobs/1196763.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 武汉 | 2026-12-07 | — |
 | **Sheraton Grand Zhengzhou Hotel** | **[礼宾部实习生](https://jinliqiuzhi.com/jobs/1187940.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 郑州 | 2026-12-02 | — |
-| **苏州翎略企业管理服务** | **[宁波鼎赞酒店招聘实习生](https://jinliqiuzhi.com/jobs/1188590.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 宁波 | 2026-12-02 | — |
-| ↳ | **[德清木可町文旅招聘实习生](https://jinliqiuzhi.com/jobs/1188588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 湖州 | 2026-12-02 | — |
-| **JW Marriott Hotel Hangzhou** | **[FO Trainee 前厅部实习生](https://jinliqiuzhi.com/jobs/1188023.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 杭州 | 2026-12-01 | — |
-| ↳ | **[Housekeeping Trainee客房部实习生](https://jinliqiuzhi.com/jobs/1188024.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 杭州 | 2026-12-01 | — |
-| **Sheraton Qingdao Jiaozhou Hotel** | **[礼宾实习生](https://jinliqiuzhi.com/jobs/1188048.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%85%92%E5%BA%97)** | 青岛 | 2026-12-01 | — |
 
 ## 汽车服务
 
