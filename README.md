@@ -1,8 +1,8 @@
 # 2027 零售餐饮服务实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **122** 个，每天自动更新。
+最近 30 天企业官网新发布的零售餐饮服务方向的实习岗位（含零售管培、餐饮运营与酒店服务岗位），兼顾 2026 届春招补录与 2027 届实习，共 **120** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>122</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>120</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">锦鲤求职 · 零售餐饮服务实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/industries/consumer.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_service_internship">
@@ -30,9 +30,9 @@
 
 ## 目录
 
-- [餐饮](#餐饮)（60）
+- [餐饮](#餐饮)（59）
 - [酒店](#酒店)（51）
-- [汽车服务](#汽车服务)（6）
+- [汽车服务](#汽车服务)（5）
 - [零售](#零售)（2）
 - [维修服务](#维修服务)（2）
 - [安保服务](#安保服务)（1）
@@ -100,7 +100,6 @@
 | **Sanya Marriott Yalong Bay Resort & Spa** | **[咖啡厅实习生](https://jinliqiuzhi.com/jobs/1196729.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 三亚 | 2026-12-07 | — |
 | **JW Marriott Hotel Hangzhou** | **[F&B Service Trainee餐饮服务实习生](https://jinliqiuzhi.com/jobs/1193012.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 杭州 | 2026-12-04 | — |
 | **Lishui Marriott Hotel** | **[西厨实习生](https://jinliqiuzhi.com/jobs/1193036.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 丽水 | 2026-12-04 | — |
-| **The Ritz-Carlton, Suzhou** | **[餐饮部实习生 F&B Trainee](https://jinliqiuzhi.com/jobs/1187896.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E9%A4%90%E9%A5%AE)** | 苏州 | 2026-12-03 | — |
 
 ## 酒店
 
@@ -167,7 +166,6 @@
 | ↳ | **[售后技术实习生 别克 南汇](https://jinliqiuzhi.com/jobs/1203518.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 上海 | 2026-12-10 | — |
 | **特斯拉** | **[2027届-服务实习生-山东](https://jinliqiuzhi.com/jobs/1197937.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 烟台、青岛、济南 | 2026-12-08 | — |
 | ↳ | **[2027届-服务实习生-内蒙古包头](https://jinliqiuzhi.com/jobs/1197938.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 包头 | 2026-12-08 | — |
-| ↳ | **[2027届-服务实习生-榆林](https://jinliqiuzhi.com/jobs/1190958.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_service_internship&utm_content=%E6%B1%BD%E8%BD%A6%E6%9C%8D%E5%8A%A1)** | 榆林 | 2026-12-03 | — |
 
 ## 零售
 
